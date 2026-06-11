@@ -8,4 +8,4 @@ Welcome to my digital lab! 🚀 I’m a passionate Data Analytics student dedica
 
 💬 **Let's connect:** Ask me about my latest data cleaning challenge or what I'm building next!
 
-🎯 *“In God we trust, all others must bring data.”*
+
